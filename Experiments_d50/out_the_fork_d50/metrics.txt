@@ -1,0 +1,12 @@
+[the_fork seed 0]  (SDE = agents following phi, GEN = generator density)
+SDE agents, NO reflection: only phi keeps them out
+inside obstacles:   SDE max 0.25% at one time; 1.2% of agents were inside one at some moment, deepest 0.049   |  GEN mean 0.01%, max 0.25%
+same agents with reflection: 0.9% needed it, 88.2% in the zone at T
+paths through walls: SDE 0.00%   |  GEN 0.12%   (share of paths that ever cut through a wall box between two frames)
+out of the map:     SDE max 0.00%   |  GEN max 0.12%
+qualified at T:     SDE 85.4%   |  GEN 86.4%
+speed p50 / p99:    SDE 7.4 / 14.9   |  GEN 6.6 / 9.4   (VMAX 11.7; SDE frame to frame change 2.78)
+hugging obstacles:  SDE 0.09% of agent time within 0.05 of an obstacle
+top share at T/2:   SDE 47.4%   |  GEN 48.9%   (symmetric course: 50% expected)
+symmetry error:     SDE 2.5   |  GEN 1.2   (average |top share - 50| over the run, agents off the centre line; 0 = perfectly mirror symmetric)
+training:           HJB residual at the end 0.70, lowest loss_phi -5.8  ->  OK

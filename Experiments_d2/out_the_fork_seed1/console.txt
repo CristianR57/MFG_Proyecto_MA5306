@@ -1,0 +1,23 @@
+D:\uni\apac-net fall guys\out\apac_fallguys_v3.py:802: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(), save("training.png", lambda p: fig.savefig(p, dpi=150)), plt.show()
+D:\uni\apac-net fall guys\out\apac_fallguys_v3.py:874: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(), save("snapshots.png", lambda p: fig.savefig(p, dpi=150)), plt.show()
+D:\uni\apac-net fall guys\out\apac_fallguys_v3.py:887: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(), save("routes.png", lambda p: fig.savefig(p, dpi=150)), plt.show()
+===== course: the_fork | seed: 1 | device: cuda (output folder: out_the_fork_seed1) =====
+saved out_the_fork_seed1\training.png
+[the_fork seed 1]  (SDE = agents following phi, GEN = generator density)
+SDE agents, NO reflection: only phi keeps them out
+inside obstacles:   SDE max 0.00% at one time; 0.0% of agents were inside one at some moment, deepest 0.000   |  GEN mean 0.00%, max 0.00%
+same agents with reflection: 0.0% needed it, 84.6% in the zone at T
+paths through walls: SDE 0.00%   |  GEN 0.00%   (share of paths that ever cut through a wall box between two frames)
+out of the map:     SDE max 0.00%   |  GEN max 0.00%
+qualified at T:     SDE 87.3%   |  GEN 87.1%
+speed p50 / p99:    SDE 7.4 / 14.9   |  GEN 6.6 / 9.9   (VMAX 11.7; SDE frame to frame change 2.80)
+hugging obstacles:  SDE 0.01% of agent time within 0.05 of an obstacle
+top share at T/2:   SDE 50.5%   |  GEN 50.7%   (symmetric course: 50% expected)
+symmetry error:     SDE 0.6   |  GEN 1.0   (average |top share - 50| over the run, agents off the centre line; 0 = perfectly mirror symmetric)
+saved out_the_fork_seed1\snapshots.png
+training:           HJB residual at the end 0.50, lowest loss_phi -5.3  ->  OK
+saved out_the_fork_seed1\routes.png
+saved out_the_fork_seed1\fall_guys_apacnet.gif

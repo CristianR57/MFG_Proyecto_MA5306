@@ -1,0 +1,12 @@
+[one_gap_pillar seed 0]  (SDE = agents following phi, GEN = generator density)
+SDE agents, NO reflection: only phi keeps them out
+inside obstacles:   SDE max 0.00% at one time; 0.0% of agents were inside one at some moment, deepest 0.000   |  GEN mean 0.00%, max 0.12%
+same agents with reflection: 0.0% needed it, 84.8% in the zone at T
+paths through walls: SDE 0.00%   |  GEN 0.00%   (share of paths that ever cut through a wall box between two frames)
+out of the map:     SDE max 0.00%   |  GEN max 0.00%
+qualified at T:     SDE 86.1%   |  GEN 81.2%
+speed p50 / p99:    SDE 6.7 / 14.2   |  GEN 5.8 / 8.9   (VMAX 12.0; SDE frame to frame change 2.69)
+hugging obstacles:  SDE 0.00% of agent time within 0.05 of an obstacle
+top share at T/2:   SDE 46.0%   |  GEN 48.8%   (symmetric course: 50% expected)
+symmetry error:     SDE 3.3   |  GEN 1.5   (average |top share - 50| over the run, agents off the centre line; 0 = perfectly mirror symmetric)
+training:           HJB residual at the end 0.51, lowest loss_phi -5.1  ->  OK

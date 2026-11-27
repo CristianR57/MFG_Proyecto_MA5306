@@ -1,0 +1,79 @@
+===== course: one_gap_pillar | seed: 0 | device: cuda (output folder: out_one_gap_pillar_d50) =====
+warm start done, fit error 0.0000
+it      0 | loss_phi   14.506 | loss_G  167.178 | HJB residual  9.5282 |   0.0 it/s
+it    500 | loss_phi    1.585 | loss_G   75.674 | HJB residual  1.9815 |  15.2 it/s
+it   1000 | loss_phi    0.780 | loss_G   52.882 | HJB residual  1.5242 |  10.6 it/s
+it   1500 | loss_phi    0.074 | loss_G   50.524 | HJB residual  1.8547 |   9.6 it/s
+it   2000 | loss_phi   -0.082 | loss_G   47.522 | HJB residual  1.9462 |   9.1 it/s
+it   2500 | loss_phi    0.339 | loss_G   29.385 | HJB residual  2.3556 |   8.9 it/s
+it   3000 | loss_phi   -1.026 | loss_G   28.257 | HJB residual  1.7917 |   8.7 it/s
+it   3500 | loss_phi   -0.952 | loss_G   18.709 | HJB residual  2.1624 |   8.6 it/s
+it   4000 | loss_phi   -1.063 | loss_G   28.060 | HJB residual  2.0749 |   8.5 it/s
+it   4500 | loss_phi   -1.303 | loss_G   21.223 | HJB residual  1.9193 |   8.5 it/s
+it   5000 | loss_phi   -1.422 | loss_G   19.926 | HJB residual  2.0112 |   8.4 it/s
+it   5500 | loss_phi   -1.381 | loss_G   26.799 | HJB residual  2.2500 |   8.4 it/s
+it   6000 | loss_phi   -1.933 | loss_G   18.482 | HJB residual  2.0247 |   8.4 it/s
+it   6500 | loss_phi   -1.672 | loss_G   19.318 | HJB residual  1.7774 |   8.3 it/s
+it   7000 | loss_phi   -2.311 | loss_G   27.368 | HJB residual  1.4345 |   8.3 it/s
+it   7500 | loss_phi   -2.809 | loss_G   19.482 | HJB residual  1.5208 |   8.3 it/s
+it   8000 | loss_phi   -1.581 | loss_G   11.566 | HJB residual  2.1512 |   8.3 it/s
+it   8500 | loss_phi   -2.760 | loss_G   11.796 | HJB residual  1.5217 |   8.3 it/s
+it   9000 | loss_phi   -2.428 | loss_G   18.844 | HJB residual  1.8347 |   8.2 it/s
+it   9500 | loss_phi   -1.734 | loss_G   26.783 | HJB residual  1.6333 |   8.2 it/s
+it  10000 | loss_phi   -2.377 | loss_G   17.009 | HJB residual  1.7836 |   8.2 it/s
+it  10500 | loss_phi   -1.844 | loss_G   40.799 | HJB residual  1.7102 |   8.2 it/s
+it  11000 | loss_phi   -2.942 | loss_G   11.239 | HJB residual  1.3909 |   8.2 it/s
+it  11500 | loss_phi   -2.665 | loss_G   19.399 | HJB residual  1.5371 |   8.2 it/s
+it  12000 | loss_phi   -2.604 | loss_G    3.774 | HJB residual  1.6993 |   8.2 it/s
+it  12500 | loss_phi   -2.503 | loss_G    3.685 | HJB residual  1.5733 |   8.2 it/s
+it  13000 | loss_phi   -3.415 | loss_G    2.999 | HJB residual  1.3965 |   8.2 it/s
+it  13500 | loss_phi   -2.607 | loss_G   19.788 | HJB residual  1.6079 |   8.2 it/s
+it  14000 | loss_phi   -3.016 | loss_G   10.380 | HJB residual  1.5703 |   8.2 it/s
+it  14500 | loss_phi   -2.938 | loss_G    3.559 | HJB residual  1.7108 |   8.2 it/s
+it  15000 | loss_phi   -3.078 | loss_G    3.226 | HJB residual  1.6263 |   8.1 it/s
+it  15500 | loss_phi   -3.048 | loss_G    3.854 | HJB residual  1.6890 |   8.1 it/s
+it  16000 | loss_phi   -3.043 | loss_G   10.308 | HJB residual  1.5980 |   8.1 it/s
+it  16500 | loss_phi   -3.476 | loss_G    4.182 | HJB residual  1.3851 |   8.1 it/s
+it  17000 | loss_phi   -2.926 | loss_G   11.890 | HJB residual  1.5105 |   8.1 it/s
+it  17500 | loss_phi   -2.965 | loss_G    4.028 | HJB residual  1.8511 |   8.1 it/s
+it  18000 | loss_phi   -3.640 | loss_G    2.781 | HJB residual  1.1526 |   8.1 it/s
+it  18500 | loss_phi   -4.050 | loss_G    2.428 | HJB residual  1.2806 |   8.1 it/s
+it  19000 | loss_phi   -3.303 | loss_G    3.510 | HJB residual  1.2701 |   8.1 it/s
+it  19500 | loss_phi   -3.028 | loss_G    2.418 | HJB residual  1.4939 |   8.1 it/s
+it  20000 | loss_phi   -3.419 | loss_G    2.408 | HJB residual  1.5030 |   8.1 it/s
+it  20500 | loss_phi   -3.654 | loss_G    3.628 | HJB residual  1.2119 |   8.1 it/s
+it  21000 | loss_phi   -3.974 | loss_G   11.029 | HJB residual  1.2495 |   8.1 it/s
+it  21500 | loss_phi   -3.171 | loss_G   10.375 | HJB residual  1.5427 |   8.1 it/s
+it  22000 | loss_phi   -3.993 | loss_G    2.853 | HJB residual  1.2605 |   8.1 it/s
+it  22500 | loss_phi   -3.890 | loss_G   10.897 | HJB residual  1.2318 |   8.1 it/s
+it  23000 | loss_phi   -3.744 | loss_G    2.538 | HJB residual  1.2469 |   8.1 it/s
+it  23500 | loss_phi   -3.808 | loss_G    2.337 | HJB residual  1.1087 |   8.1 it/s
+it  24000 | loss_phi   -4.289 | loss_G    2.756 | HJB residual  1.1709 |   8.1 it/s
+it  24500 | loss_phi   -3.839 | loss_G    9.980 | HJB residual  1.1605 |   8.1 it/s
+it  25000 | loss_phi   -3.704 | loss_G    2.660 | HJB residual  1.0560 |   8.1 it/s
+it  25500 | loss_phi   -4.182 | loss_G    2.365 | HJB residual  1.1784 |   8.1 it/s
+it  26000 | loss_phi   -4.213 | loss_G    2.370 | HJB residual  1.1351 |   8.1 it/s
+it  26500 | loss_phi   -4.493 | loss_G    3.139 | HJB residual  0.9488 |   8.1 it/s
+it  27000 | loss_phi   -4.387 | loss_G    9.989 | HJB residual  1.0215 |   8.1 it/s
+it  27500 | loss_phi   -4.497 | loss_G    2.492 | HJB residual  1.0635 |   8.1 it/s
+it  28000 | loss_phi   -4.348 | loss_G    2.380 | HJB residual  1.0533 |   8.1 it/s
+it  28500 | loss_phi   -3.784 | loss_G    9.396 | HJB residual  0.9459 |   8.1 it/s
+it  29000 | loss_phi   -4.178 | loss_G   11.047 | HJB residual  1.0750 |   8.1 it/s
+it  29500 | loss_phi   -3.915 | loss_G    2.128 | HJB residual  1.1796 |   8.1 it/s
+it  30000 | loss_phi   -4.504 | loss_G    2.745 | HJB residual  1.0225 |   8.1 it/s
+saved out_one_gap_pillar_d50/training.png
+[one_gap_pillar seed 0]  (SDE = agents following phi, GEN = generator density)
+SDE agents, NO reflection: only phi keeps them out
+inside obstacles:   SDE max 0.62% at one time; 3.4% of agents were inside one at some moment, deepest 0.048   |  GEN mean 0.02%, max 0.25%
+same agents with reflection: 3.2% needed it, 79.1% in the zone at T
+paths through walls: SDE 0.00%   |  GEN 0.00%   (share of paths that ever cut through a wall box between two frames)
+out of the map:     SDE max 0.00%   |  GEN max 0.00%
+qualified at T:     SDE 78.0%   |  GEN 76.9%
+speed p50 / p99:    SDE 6.5 / 14.1   |  GEN 5.7 / 8.8   (VMAX 12.0; SDE frame to frame change 2.69)
+hugging obstacles:  SDE 0.32% of agent time within 0.05 of an obstacle
+top share at T/2:   SDE 51.0%   |  GEN 52.7%   (symmetric course: 50% expected)
+symmetry error:     SDE 4.8   |  GEN 5.2   (average |top share - 50| over the run, agents off the centre line; 0 = perfectly mirror symmetric)
+saved out_one_gap_pillar_d50/snapshots.png
+training:           HJB residual at the end 1.01, lowest loss_phi -5.1  ->  OK
+saved out_one_gap_pillar_d50/routes.png
+saved out_one_gap_pillar_d50/fall_guys_apacnet.gif
