@@ -294,7 +294,7 @@ def walls(x):
     return torch.where(in_box(x) > 0, torch.full_like(skirt, W_IN), skirt)
 
 def push_out(x, t):
-   """Solo población: la masa dentro de un obstáculo paga un costo creciente con la profundidad, cuyo gradiente indica la salida más cercana."""
+    """Solo población: la masa dentro de un obstáculo paga un costo creciente con la profundidad, cuyo gradiente indica la salida más cercana."""
     d = (BOX_W * torch.relu(box_depths(x))).sum(1, keepdim=True)
     if C["hammers"]:
         d = d + torch.relu(HAMMER_R - hammer_dist(x, t)).sum(0)
